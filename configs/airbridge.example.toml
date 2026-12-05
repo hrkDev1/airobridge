@@ -1,0 +1,21 @@
+# AirBridge Hub Example Configuration
+
+[node]
+name = "AirBridge Hub"
+id = "hub-local"
+
+[network]
+bind_addr = "0.0.0.0"
+port = 7443
+
+[discovery]
+enabled = true
+service_type = "_airbridge._tcp.local."
+
+[storage]
+receive_dir = "./received"
+max_file_size_mb = 4096
+
+[security]
+require_pairing = true
+identity_key_path = "./airbridge.key"

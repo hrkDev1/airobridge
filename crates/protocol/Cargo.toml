@@ -1,0 +1,17 @@
+[package]
+name = "airbridge-protocol"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Wire protocol envelopes, control-plane messages, and versioning types for AirBridge."
+
+[lints]
+workspace = true
+
+[dependencies]
+airbridge-core.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

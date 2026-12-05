@@ -1,0 +1,27 @@
+[package]
+name = "airbridge-hub"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Main AirBridge self-hosted local-network coordination hub executable."
+
+[lints]
+workspace = true
+
+[dependencies]
+airbridge-core.workspace = true
+airbridge-discovery.workspace = true
+airbridge-identity.workspace = true
+airbridge-protocol.workspace = true
+airbridge-transfer.workspace = true
+hex.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+axum.workspace = true
+futures-util.workspace = true
+uuid.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio-util = { version = "0.7", features = ["io"] }

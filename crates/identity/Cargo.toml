@@ -1,0 +1,21 @@
+[package]
+name = "airbridge-identity"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Ed25519 cryptographic device identity, challenge-response enrollment, and revocation."
+
+[lints]
+workspace = true
+
+[dependencies]
+airbridge-core.workspace = true
+ed25519-dalek.workspace = true
+hex.workspace = true
+rand.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+uuid.workspace = true

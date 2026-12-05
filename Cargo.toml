@@ -1,0 +1,51 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/hub",
+    "crates/core",
+    "crates/protocol",
+    "crates/discovery",
+    "crates/identity",
+    "crates/transfer",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+repository = "https://github.com/example/airbridge"
+authors = ["AirBridge Contributors"]
+
+[workspace.dependencies]
+airbridge-core = { path = "crates/core" }
+airbridge-discovery = { path = "crates/discovery" }
+airbridge-identity = { path = "crates/identity" }
+airbridge-protocol = { path = "crates/protocol" }
+airbridge-transfer = { path = "crates/transfer" }
+
+
+axum = { version = "0.8", features = ["ws"] }
+ed25519-dalek = { version = "3.0.0", features = ["rand_core"] }
+futures-util = "0.3"
+hex = "0.4"
+rand = "0.10.4"
+rusqlite = { version = "0.34", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.11.3"
+thiserror = "2.0"
+tokio = { version = "1.43", features = ["fs", "io-util", "macros", "rt-multi-thread", "signal", "sync", "time"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1.12", features = ["serde", "v4"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"

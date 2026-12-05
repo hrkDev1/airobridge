@@ -1,0 +1,38 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Node / Desktop
+apps/desktop/node_modules/
+apps/desktop/dist/
+apps/desktop/.vite/
+npm-debug.log*
+pnpm-debug.log*
+
+# Android / Gradle
+apps/android/.gradle/
+apps/android/build/
+apps/android/*/build/
+apps/android/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Runtime / Local State
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+configs/airbridge.toml
+/data/
+/transfers/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

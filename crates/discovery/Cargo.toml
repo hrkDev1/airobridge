@@ -1,0 +1,15 @@
+[package]
+name = "airbridge-discovery"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Local-network mDNS/DNS-SD service discovery interfaces for AirBridge."
+
+[lints]
+workspace = true
+
+[dependencies]
+airbridge-core.workspace = true
+serde.workspace = true
+thiserror.workspace = true
